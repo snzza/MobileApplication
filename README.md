@@ -1,7 +1,23 @@
 # Task Week 12 — Flutter Chat (Materi 10)
 
-Aplikasi Flutter dengan chat ala WhatsApp. Lanjutan dari Week 11 (Flutter + REST API).
-Login memakai Firebase, data disimpan di MySQL lewat backend `notification_api` (Flask).
+Tugas Pertemuan 12 Pemrograman Mobile (KB1185). Aplikasi ini lanjutan
+dari Task Week 11 (aplikasi terhubung ke Notification API), yang
+sebelumnya dikembangkan dari backend Task Week 10. Di pertemuan ini
+aplikasinya ditambah fitur chat ala WhatsApp.
+
+Repo sebelumnya: https://github.com/snzza/TaskWeek11-MobileApplication
+
+Login tetap memakai Firebase Auth seperti Week 11, data disimpan di
+MySQL lewat backend `notification_api` (Flask). Dashboard, kotak masuk
+notifikasi, dan profil dari Week 11 tetap dipakai, sekarang ditambah
+daftar chat, ruang chat, dan grup.
+
+## Identitas Mahasiswa
+
+- Nama: Rico Adi Pratama
+- NIM: 1124160054
+- Program Studi: Teknik Informatika
+- Kelas: Software Engineering 2
 
 ## Fitur
 
